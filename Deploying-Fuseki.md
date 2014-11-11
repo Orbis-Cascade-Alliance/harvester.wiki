@@ -1,5 +1,3 @@
-# Deploying Fuseki
-
 The functionality of the harvester depends on an RDF triplestore and SPARQL endpoint to link Cultural Heritage Objects with finding aids. Any SPARQL 1.1 compliant endpoint may be used, but Apache Fuseki has been chosen for ease of use, clarity of documentation, and active user base. Any Fuseki version after 1.1 requires Java 7 installed and set as the default JVM on the server.
 
 ## 1. Download and Unzip Fuseki
