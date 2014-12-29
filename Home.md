@@ -5,7 +5,7 @@ This is the documentation wiki for the Orbis Cascade Harvester application. The 
 ## Deployment
 The application can be deployed on any platform, but a stable Linux server distribution with a well-maintained package manager is recommended. Since the Harvester test server is Ubuntu 14.04 LTS, the following instructions are specific to deploying in Ubuntu, but the steps apply generally to any platform capable of running the Apache Tomcat servlet container.
 
-1. Tomcat
+1. [Installing Tomcat](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Installing-Tomcat)
 2. Deploying Orbeon
 3. [Deploying Fuseki](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Deploying-Fuseki)
 4. Authentication
