@@ -7,7 +7,7 @@ The application can be deployed on any platform, but a stable Linux server distr
 
 1. Tomcat
 2. Deploying Orbeon
-3. Deploying Fuseki
+3. [Deploying Fuseki](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Deploying-Fuseki)
 4. Authentication
 
 ## Interfaces
