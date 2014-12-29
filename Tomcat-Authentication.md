@@ -8,7 +8,7 @@ After creating the user and role, save and exit the file and restart Tomcat for 
 ## Restrict Access to /harvester/admin in Orbeon
 Now that we have created a new 'harvester-admin' role in Tomcat, we can now restrict access to the administrative backend of the Harvester through Orbeon's web.xml following the standard Tomcat protocol.
 
-Edit `/var/lib/tomcat7/webapps/orbeon/WEB-INF/web.xml` and scroll to the bottom of the file. We will place authentication instructions above the session-config element. 
+Edit `/var/lib/tomcat7/webapps/orbeon/WEB-INF/web.xml` and scroll to the bottom of the file. We will place authentication instructions above the session-config element. After saving web.xml, restart Tomcat.
 
     <security-constraint>
         <web-resource-collection>
