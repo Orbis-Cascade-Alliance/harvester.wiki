@@ -9,7 +9,7 @@ The application can be deployed on any platform, but a stable Linux server distr
 2. [Deploying Orbeon](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Deploying-Orbeon)
 3. [Deploying Fuseki](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Deploying-Fuseki)
 4. [Installing Apache2 and Enabling mod_proxy](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Apache-Proxypass)
-5. Authentication
+5. [Tomcat Authentication](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Tomcat-Authentication)
 
 ## Interfaces
 
