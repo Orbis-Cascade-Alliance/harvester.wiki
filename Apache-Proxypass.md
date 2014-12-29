@@ -1,0 +1,16 @@
+Apache is not required for functionality, but is necessary to provide cleaner URIs by making http://harvester.orbiscascade.org a proxy for http://harvester.orbiscascade.org:8080/orbeon/harvester/
+
+1. Install Apache web server `sudo apt-get install apache2`
+2. Enable mod_proxy `sudo a2enmod proxy`
+3. Edit the default site configuration `sudo vi /etc/apache2/sites-enabled/000-default.conf`:
+
+***
+    ProxyPass / http://localhost:8080/orbeon/harvester/
+    ProxyPassReverse / http://localhost:8080/orbeon/harvester/
+    
+    <Location />
+        Order allow,deny
+        Allow from all
+    </Location>
+
+Save and exit the file. Restart Apache with `sudo service apache2 restart` for the changes to take affect. You should be able to access the home page of the server application by going to http://harvester.orbiscascade.org
