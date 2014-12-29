@@ -4,7 +4,7 @@ The first step in deploying the Harvester application is to deploy Tomcat on the
 
     sudo apt-get install tomcat7
 
-This will install Tomcat and all dependencies, including the latest Java JDK. Tomcat's home in Ubuntu is /var/lib/tomcat7 by default.
+This will install Tomcat and all dependencies, including the latest Java JDK. Tomcat's home in Ubuntu is `/var/lib/tomcat7` by default.
 
 ## Configuring the Virtual Machine
 
