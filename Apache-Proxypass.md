@@ -2,7 +2,7 @@ Apache is not required for functionality, but is necessary to provide cleaner UR
 
 1. Install Apache web server `sudo apt-get install apache2`
 2. Enable mod_proxy `sudo a2enmod proxy`
-3. Edit the default site configuration `sudo vi /etc/apache2/sites-enabled/000-default.conf`:
+3. Edit the default site configuration `sudo vi /etc/apache2/sites-enabled/000-default.conf` and insert the following before the `</VirtualHost>`:
 
 ***
     ProxyPass / http://localhost:8080/orbeon/harvester/
