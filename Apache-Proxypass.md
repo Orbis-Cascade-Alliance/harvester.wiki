@@ -14,3 +14,5 @@ Apache is not required for functionality, but is necessary to provide cleaner UR
     </Location>
 
 Save and exit the file. Restart Apache with `sudo service apache2 restart` for the changes to take effect. You should be able to access the home page of the harvester application by going to http://harvester.orbiscascade.org
+
+**Note** The XForms web form pages (admin and admin/import) do not function via Apache Proxypass, so you will have to access the administrative section through Orbeon directly at port 8080.
