@@ -9,6 +9,7 @@ Two minor configurations need to be applied to Orbeon.
   * Create orbeon.xml in $TOMCAT_HOME/conf/Catalina/localhost
   * Insert the following XML fragment (substituting ”/var/lib/tomcat7” with $TOMCAT_HOME if necessary):
     `<Context path="/orbeon" docBase="/var/lib/tomcat7/webapps/orbeon" allowLinking="true"/>`
+  * Save the file.
 
 * Set the plain theme:
   * Edit $TOMCAT_HOME/webapps/orbeon/WEB-INF/resources/config/properties-local.xml.template, insert within `<properties>`:
