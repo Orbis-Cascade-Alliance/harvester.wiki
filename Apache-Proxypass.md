@@ -13,4 +13,4 @@ Apache is not required for functionality, but is necessary to provide cleaner UR
         Allow from all
     </Location>
 
-Save and exit the file. Restart Apache with `sudo service apache2 restart` for the changes to take effect. You should be able to access the home page of the server application by going to http://harvester.orbiscascade.org
+Save and exit the file. Restart Apache with `sudo service apache2 restart` for the changes to take effect. You should be able to access the home page of the harvester application by going to http://harvester.orbiscascade.org
