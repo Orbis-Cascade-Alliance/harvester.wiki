@@ -1,5 +1,3 @@
-# Installing Tomcat
-
 The first step in deploying the Harvester application is to deploy Tomcat on the server. Tomcat7 is recommended over Tomcat8. In Ubuntu, this can be done via the package manager--
 
     sudo apt-get install tomcat7
