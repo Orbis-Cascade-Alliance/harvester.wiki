@@ -1,5 +1,3 @@
-# Deploying Orbeon
-
 [Orbeon](http://www.orbeon.com) is a the XForms processor that handles all of the back end harvesting and transformation workflows. Additionally, with the XML Pipeline Language (XPL), it handles the public user interface, interacting with Apache Fuseki to deliver SPARQL query results in HTML, Atom, and other formats through REST and content negotiation.
 
 [Download](http://www.orbeon.com/download) the latest free, open source Orbeon Community Edition (CE) zip file. Within the root folder in this zip file, you'll find orbeon.war. Extract orbeon.war and place in the Tomcat webapps folder.
