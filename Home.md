@@ -18,5 +18,8 @@ The Harvester application includes a public user interface for viewing CHOs asso
 1. [Batch Import](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Batch-Import)
 
 ### Ingestion Web Services
+1. [check](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Admin-Check)
+1. [getRDF](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Admin-getRDF)
+1. [ingest](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Admin-Ingest)
 
 ## Public User Interface
