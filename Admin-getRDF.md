@@ -11,4 +11,4 @@ It accepts four request parameters:
 
 ## More Information
 
-This workflow is controlled by [xpl/controllers/getRDF.xpl](https://github.com/Orbis-Cascade-Alliance/harvester/blob/master/xpl/controllers/getRDF.xpl).
+This workflow is controlled by [xpl/controllers/getRDF.xpl](https://github.com/Orbis-Cascade-Alliance/harvester/blob/master/xpl/controllers/getRDF.xpl). See also [Data Model](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Data-Model)
