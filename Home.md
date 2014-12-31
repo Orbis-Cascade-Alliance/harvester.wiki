@@ -14,12 +14,12 @@ The application can be deployed on any platform, but a stable Linux server distr
 The Harvester application includes a public user interface for viewing CHOs associated with a finding aid, a listing of data dumps, and a SPARQL endpoint. The backend includes administrative workflows for initiating ingestion processes and creating data dumps.
 
 ## Administrative
-1. [Administrative Home](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Administrative-Home)
-1. [Batch Import](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Batch-Import)
+* [Administrative Home](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Administrative-Home)
+* [Batch Import](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Batch-Import)
 
 ### Ingestion Web Services
-1. [check](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Admin-Check)
-1. [getRDF](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Admin-getRDF)
-1. [ingest](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Admin-Ingest)
+* [check](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Admin-Check)
+* [getRDF](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Admin-getRDF)
+* [ingest](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Admin-Ingest)
 
 ## Public User Interface
