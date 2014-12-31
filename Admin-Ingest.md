@@ -10,4 +10,4 @@ It accepts three request parameters:
 
 ## More Information
 
-This workflow is controlled by [xpl/controllers/ingest.xpl](https://github.com/Orbis-Cascade-Alliance/harvester/blob/master/xpl/controllers/ingest.xpl).
+This workflow is controlled by [xpl/controllers/ingest.xpl](https://github.com/Orbis-Cascade-Alliance/harvester/blob/master/xpl/controllers/ingest.xpl). See also [Data Model](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Data-Model)
