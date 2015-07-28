@@ -15,7 +15,7 @@ The root element of the XML response is `<response>`. For each set URL, there is
 There are three types of errors, distinguished by the @type attribute on the error element.
 
 1. `http` : An HTTP error (such as a 404 Not Found) or a the URL does not response well-formed XML. The exception is caught by the Orbeon [Exception Catcher](http://wiki.orbeon.com/forms/doc/developer-guide/processors-other-generators#TOC-Exception-catcher) processor, which is built on Java exception mechanisms.
-1. `oai-pmh` : If an XML response is received from the set URL, but it contains an `oai:error`, the OAI-PMH error message is outputted in the Check API response. This error might occur if the verb or other required URL parameter is not provided, according to the OAI-PMH protocol.
+1. `oai-pmh` : If an XML response is received from the set URL, but it contains an `<oai:error>`, the OAI-PMH error message is outputted in the Check API response. This error might occur if the verb or other required URL parameter is not provided, according to the OAI-PMH protocol.
 1. `other` : If an XML response is received from the set URL, but the root element is not in the OAI namespace, the set URL is presumed not to be valid OAI-PMH, and therefore a count of matching CHOs would be inaccurate.
 
 ### Example Response
