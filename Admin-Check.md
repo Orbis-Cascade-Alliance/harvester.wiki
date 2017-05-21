@@ -4,12 +4,11 @@ The service iterates through one or more OAI-PMH sets (including paginations via
 
 There are two mandatory request parameters and one optional:
 
-1. `sets` : URL-encoded OAI-PMH set URL(s), separated by '|'
-1. `repository` : must match the @mainagencycode in the finding aid
-1. `ark` : (Optional) Must conform to the format, 'ark:/80444/xv43658', for example.
+1. `set` : URL-encoded OAI-PMH set URL
+1. `ark` : **Optional** Must conform to the format, 'ark:/80444/xv43658', for example.
 
 ## XML Response Model
-The root element of the XML response is `<response>`. For each set URL, there is a `<set>` node, which contains the `<url>` and, if successful, the `<count>` of CHOs that match the provided ARK parameter OR contain any ARK whatsoever, if the ARK parameter is not supplied. If there is an error, there will be an `<error>` element instead of `<count>`.
+The root element of the XML response is `<set>`, which contains the `<url>` and, if successful, the `<count>` of CHOs that match the provided ARK parameter OR contain any ARK whatsoever, if the ARK parameter is not supplied. If there is an error, there will be an `<error>` element instead of `<count>`.
 
 ### Errors
 There are three types of errors, distinguished by the @type attribute on the error element.
@@ -18,9 +17,8 @@ There are three types of errors, distinguished by the @type attribute on the err
 1. `oai-pmh` : If an XML response is received from the set URL, but it contains an `<oai:error>`, the OAI-PMH error message is outputted in the Check API response. This error might occur if the verb or other required URL parameter is not provided, according to the OAI-PMH protocol.
 1. `other` : If an XML response is received from the set URL, but the root element is not in the OAI namespace, the set URL is presumed not to be valid OAI-PMH, and therefore a count of matching CHOs would be inaccurate.
 
-### Example Response
+### Example Responses
 
-    <response>
         <set>
             <url>http://digital.boisestate.edu/oai/oai.php?verb=ListRecords&amp;metadataPrefix=oai_qdc&amp;set=roach</url>
             <count>81</count>
@@ -37,7 +35,6 @@ There are three types of errors, distinguished by the @type attribute on the err
             <url>http://www.google.com</url>
             <error type="http">Fatal error: The markup in the document preceding the root element must be well-formed.</error>
         </set>
-    </response>
 
 ## More Information
 
