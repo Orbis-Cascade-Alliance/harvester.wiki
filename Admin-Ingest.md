@@ -6,7 +6,7 @@ It accepts three request parameters:
 
 1. `sets` : **required** URL-encoded OAI-PMH set URL(s), separated by '|'
 1. `repository` : **required** must match the @mainagencycode in the finding aid
-1. `target` : **required** the target designates the target platform for eventual aggregation. Accepted values are 'primo' or 'dpla'. Any other value (or null) will designate CHOs for aggregation in both systems. The target is captured as a literal in doap:audience in the ore:Aggregation.
+1. `target` : **required** the target designates the target platform(s) for eventual aggregation, concatenated by a comma character. Accepted values are 'primo', 'dpla', or 'aw'. Any other value (or null) will designate CHOs for aggregation in all systems. The target is captured as a literal in doap:audience in the ore:Aggregation.
 1. `rights` : **optional** Accepts a key for a standardized rights statement that is converted into a Rightsstatements.org or Creative Commons URI upon publication.
 1. `rightsText` : **optional** A free-text rights statement may be encoded and passed with this parameter
 1. `type` : **optional** A DCMI Type (just the string) that is converted to a full URI on publication. E.g., `InteractiveResource`.
