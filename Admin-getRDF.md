@@ -11,7 +11,7 @@ It accepts four request parameters:
 1. `rightsText` : **optional** A free-text rights statement may be encoded and passed with this parameter
 1. `type` : **optional** A DCMI Type (just the string) that is converted to a full URI on publication. E.g., `InteractiveResource`.
 1. `format` : **optional** A mime-type, e.g., `image/jpeg`
-1. `genre` : **optional ** Getty AAT URI for a genre, mapped to all CHOs as edm:hasType
+1. `genre` : **optional** Getty AAT URI for a genre, mapped to all CHOs as edm:hasType
 1. `language` : **optional** three-letter language code
 1. `ark` : **optional** Must conform to the format, 'ark:/80444/xv43658', for example. If the ARK is not provided, then all CHOs which contain any ARK reference will be aggregated.
 1. `mode` : **optional** If the mode is set to 'test', then the first 10 matching CHOs will be transformed, and iteration through resumptionTokens will not be performed. This is useful for testing the OAI-to-RDF XSLT transformation process without waiting for pagination through large data sets.
