@@ -44,3 +44,5 @@ There are three types of errors, distinguished by the @type attribute on the err
 ## More Information
 
 This workflow is controlled by [xpl/controllers/check.xpl](https://github.com/Orbis-Cascade-Alliance/harvester/blob/master/xpl/controllers/check.xpl).
+
+An underlying SPARQL query example can be seen here: [https://gist.github.com/ewg118/2961831c21c82ba0789cc75288761643](https://gist.github.com/ewg118/2961831c21c82ba0789cc75288761643).
