@@ -15,17 +15,13 @@ The Harvester application includes a public user interface for viewing CHOs asso
 
 ## Administrative
 * [Administrative Home](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Administrative-Home)
-* [Batch Import](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Batch-Import)
 
 ### Ingestion Web Services
 * [check](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Admin-Check)
 * [getRDF](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Admin-getRDF)
 * [ingest](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Admin-Ingest)
 
-### Generating Data Dumps
-* [RDF/XML](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/RDF-XML)
-* [RDF/TTL](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/RDF-TTL)
-* [JSON-LD](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/JSON-LD)
+### DPLA Exports
 
 ### Data Model
 * [OAI-to-RDF](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Data-Model)
