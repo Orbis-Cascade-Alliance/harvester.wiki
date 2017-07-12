@@ -7,6 +7,7 @@ The application can be deployed on any platform, but a stable Linux server distr
 1. [Deploying Orbeon](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Deploying-Orbeon)
 1. [Deploying Fuseki](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Deploying-Fuseki)
 1. [Cloning and Activating the Harvester Application](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Cloning-the-Harvester-Github-Repository)
+1. [Cloning the Repository Records](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Cloning-repository_records)
 1. [Installing Apache2 and Enabling mod_proxy](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Apache-Proxypass)
 1. [Tomcat Authentication](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Tomcat-Authentication)
 
