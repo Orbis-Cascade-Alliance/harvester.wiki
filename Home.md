@@ -23,7 +23,7 @@ The Harvester application includes a public user interface for viewing CHOs asso
 * [ingest](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Admin-Ingest)
 
 ### Exports
-* [https://github.com/Orbis-Cascade-Alliance/harvester/wiki/DPLA-RDF](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/DPLA-RDF)
+* [DPLA RDF](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/DPLA-RDF)
 * 
 
 ### Data Model
