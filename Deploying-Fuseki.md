@@ -19,6 +19,7 @@ Fuseki can be configured with a Turtle RDF file that contains information about 
 	[] rdf:type fuseki:Server ;
 	   fuseki:services (	    
 	     <#nwda>
+	     <#vocab>
 	   ) .
 
 	# TDB
@@ -40,12 +41,11 @@ Fuseki can be configured with a Turtle RDF file that contains information about 
 	    fuseki:serviceReadGraphStore       "get" ;
 	    fuseki:dataset                     <#nwda_tbd> ;
 	    .
-
 	#TBD
 	<#nwda_tbd> rdf:type      tdb:DatasetTDB ;
 	    tdb:location "nwda" .
 
-<#vocabs> rdf:type fuseki:Service ;
+	<#vocabs> rdf:type fuseki:Service ;
 	    rdfs:label                      "Orbis Cascade Vocabularies" ;
 	    fuseki:name                     "vocabs" ;
 	    fuseki:serviceQuery             "query" ;
@@ -53,7 +53,7 @@ Fuseki can be configured with a Turtle RDF file that contains information about 
 	    fuseki:serviceUpdate            "update" ;
 	    fuseki:serviceUpload            "upload" ;
 	    fuseki:serviceReadWriteGraphStore      "data" ;    
-	fuseki:dataset           <#vocabs_tdb> ;
+	    fuseki:dataset           <#vocabs_tdb> ;
 	    .
 
 	<#vocabs_tdb> rdf:type      tdb:DatasetTDB ;
