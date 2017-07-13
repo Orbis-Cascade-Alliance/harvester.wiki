@@ -2,3 +2,5 @@ Agencies that do not participate in Archives West require stable URIs to connect
 
 Example:
 * http://harvester.orbiscascade.org/agency/idbb
+
+See also [Agency RDF](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Agency-RDF)
