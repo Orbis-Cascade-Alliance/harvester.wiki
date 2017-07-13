@@ -11,11 +11,16 @@ The application can be deployed on any platform, but a stable Linux server distr
 1. [Installing Apache2 and Enabling mod_proxy](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Apache-Proxypass)
 1. [Tomcat Authentication](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Tomcat-Authentication)
 
+## Extensions
+1. To-do: Adding new repositories to the harvester
+
 # Interfaces
 The Harvester application includes a public user interface for viewing CHOs associated with a finding aid, a listing of data dumps, and a SPARQL endpoint. The backend includes administrative workflows for initiating ingestion processes and creating data dumps.
 
 ## Administrative
 * [Administrative Home](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Administrative-Home)
+* Importing OAI-PMH Sets
+* Post-harvest Enrichment
 
 ### Ingestion Web Services
 * [check](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Admin-Check)
