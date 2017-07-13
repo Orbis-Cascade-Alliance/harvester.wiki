@@ -6,4 +6,6 @@ The pipeline, {$serverurl}/oai-pmh/, as defined in the Page Flow Controller, has
 ### [Identify](https://github.com/Orbis-Cascade-Alliance/harvester/blob/master/xpl/controllers/oai-pmh.xpl#L36)
 The Identify verb provides basic metadata about the OAI-PMH service. Example: [http://harvester.orbiscascade.org/oai-pmh/?verb=Identify](http://harvester.orbiscascade.org/oai-pmh/?verb=Identify)
 
-##[GetRecord](http://harvester.orbiscascade.org/oai-pmh/?verb=GetRecord&identifier=oai:harvester.orbiscascade.org:6c94990ae7292a167fa67b4142f22dc4&metadataPrefix=oai_dc)
+## [GetRecord](http://harvester.orbiscascade.org/oai-pmh/?verb=GetRecord&identifier=oai:harvester.orbiscascade.org:6c94990ae7292a167fa67b4142f22dc4&metadataPrefix=oai_dc)
+GetRecord requires an `identifier`, `metadataPrefix` (always oai_dc), and `verb=GetRecord`. The identifier is formed by concatenating oai, the domain name, and the MD5 hash-encoded CHO URI. This MD5 encoded CHO URI will always be consistently unique across all sets, as URIs themselves are unique. The hash is the identifier for the http://harvester.orbiscascade.org/record/ namespace. See [http://harvester.orbiscascade.org/record/6c94990ae7292a167fa67b4142f22dc4](http://harvester.orbiscascade.org/record/6c94990ae7292a167fa67b4142f22dc4), for example. The underlying GetRecord SPARQL query is DESCRIBE for this record URI (the ore:Aggregation URI) in the Harvester. The get-record.xpl is used for both the GetRecord OAI-PMH response and the HTML and machine-readable renditions of the record URI.
+
