@@ -2,7 +2,7 @@ According to OAI-PMH, each record must have an identifier, but this identifier c
 
 Examples:
 * [http://harvester.orbiscascade.org/record/6c94990ae7292a167fa67b4142f22dc4](http://harvester.orbiscascade.org/record/6c94990ae7292a167fa67b4142f22dc4)]
-* [http://harvester.orbiscascade.org/oai-pmh/?verb=GetRecord&identifier=oai:harvester.orbiscascade.org:6c94990ae7292a167fa67b4142f22dc4&metadataPrefix=oai_dc)(http://harvester.orbiscascade.org/oai-pmh/?verb=GetRecord&identifier=oai:harvester.orbiscascade.org:6c94990ae7292a167fa67b4142f22dc4&metadataPrefix=oai_dc)
+* [http://harvester.orbiscascade.org/oai-pmh/?verb=GetRecord&identifier=oai:harvester.orbiscascade.org:6c94990ae7292a167fa67b4142f22dc4&metadataPrefix=oai_dc](http://harvester.orbiscascade.org/oai-pmh/?verb=GetRecord&identifier=oai:harvester.orbiscascade.org:6c94990ae7292a167fa67b4142f22dc4&metadataPrefix=oai_dc)
 
 ## Machine Readable Output
 Todo: make RDF/XML, TTL, and JSON-LD available via content negotiation and URL
