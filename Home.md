@@ -35,6 +35,7 @@ The Harvester application includes a public user interface for viewing CHOs asso
 * [Index](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Index)
 * [Records](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Records)
 * [Agencies](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Agencies)
+* Test OAI-PMH
 
 ### Web Services
 * [SPARQL Endpoint](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/SPARQL-Endpoint)
