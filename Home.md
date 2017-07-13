@@ -24,10 +24,12 @@ The Harvester application includes a public user interface for viewing CHOs asso
 
 ### Data Model
 * [OAI-to-RDF](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Data-Model)
+* [Agency RDF](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Agency-RDF)
 
 ## Public User Interface
 * [Index](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Index)
-* [Record Namespace](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Record-Namespace)
+* [Records](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Records)
+* [Agencies](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Agencies)
 
 ### Web Services
 * [SPARQL Endpoint](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/SPARQL-Endpoint)
