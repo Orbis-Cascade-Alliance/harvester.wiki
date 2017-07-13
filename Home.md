@@ -27,10 +27,13 @@ The Harvester application includes a public user interface for viewing CHOs asso
 
 ## Public User Interface
 * [Index](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Index)
+* [Record Namespace](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Record-Namespace)
+
+### Web Services
 * [SPARQL Endpoint](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/SPARQL-Endpoint)
 * [Atom Feed](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Atom-Feed)
 * [APIs](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/APIs)
 
-### Exports
+#### Exports
 * [DPLA RDF](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/DPLA-RDF)
 * [Primo OAI-PMH](https://github.com/Orbis-Cascade-Alliance/harvester/wiki/Primo-OAI-PMH)
