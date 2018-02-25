@@ -20,3 +20,10 @@ It requires one request parameter, `ark`, which must conform to the format 'ark:
     <response>true</response>
 
 acording to whether there are CHOs associated with the finding aid. This API is used in the NWDA Researcher XSLT for creating a link to the Get API response in the finding aid's Collection Overview section.
+
+## Redirect
+The redirect API is available at /harvester/apis/redirect
+
+It requires one request parameter, 'uri', which must match a URI for a Cultural Heritage Object ingested into the system. If the URI is valid, the API will submit a simple SPARQL query to get the ore:Aggregation URI that is internal the the harvester system (http://harvester.orbiscascade.org/record/*, where * is a hash encoded from the original CHO URI). The system generates a semantic 303 See Other redirect to the ore:Aggregation URI. An error yields an HTTP 400 response.
+
+The function of this API is to easily view a CHO ingested into the harvester by providing its canonical URI, avoiding an intermediary step of manually entering a SPARQL query.
